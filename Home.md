@@ -10,7 +10,8 @@ gh auth login
 Me estoy encontrando problemas para encontrar un modelo local/remoto que pueda ejecutarse bien con Claude Code... Alternativamente, se podría usar Visual Studio Code, pero requiere instalar un parche para probar, pero, de mommento me resulta más dificil la instalación
 ===
 # Ejecución del modelo de Ollama
-AL final he optado por Gemma 4 (9.6 GB) ejecutado en una instancia en local sobre Ollama aprovechando que mi tarjeta gráfica tiene 16 GB
+
+Al final he optado por Gemma 4 (9.6 GB) ejecutado en una instancia en local sobre Ollama aprovechando que mi tarjeta gráfica tiene 16 GB
 ====
 # Condiciones de partida
 ## Uso de Metodología de desarrollo
@@ -20,8 +21,8 @@ En principio, la idea era utilizar como base algunos aspectos de Proceso Unifica
 Le planteé a Google Gemini esta opción:
 
 Alguno de los requisitos que tenía en la cabeza para realizar el proyecto eran esta
-- METODOLOGIA DE DESARROLLO: El proyecto se desarrollará utilizando el Proceso Unificado de Desarrollo, usando como lenguaje de programación Java 21. El agente debe proponer un plan de iteraciones, una vez conocidas las especificaciones de usuario. En la medida de lo posible se orientará el desarrollo del software usando componentes, estableciendo los contratos correspondientes mediante la creación de una interfaz con el contrato del componente. Se diseñará y actualizará un mapa de componentes especificando sus dependencias. Al final de cada iteración, el agente informará de todo lo que ha hecho.
-- TIPO DE APLICACION: La aplicación se desarrollará como una aplicación Web
+- METODOLOGÍA DE DESARROLLO: El proyecto se desarrollará utilizando el Proceso Unificado de Desarrollo, usando como lenguaje de programación Java 21. El agente debe proponer un plan de iteraciones, una vez conocidas las especificaciones de usuario. En la medida de lo posible, se orientará el desarrollo del software usando componentes, estableciendo los contratos correspondientes mediante la creación de una interfaz con el contrato del componente. Se diseñará y actualizará un mapa de componentes especificando sus dependencias. Al final de cada iteración, el agente informará de todo lo que ha hecho.
+- TIPO DE APLICACIÓN: La aplicación se desarrollará como una aplicación Web
 - CONSTRUCCION DEL SOFTWARE CON MAVEN: La construcción del código se llevará a cabo con Maven, por lo que se creará un proyecto principal, y luego tanto subproyectos maven como componentes sean necesarios. Por esta razón, se gestionarán adecuadamente todas las dependencias de los componentes internos y externos en el pom.xml. Se debe configurar la versión de java en el pom.xml para que no haya conflictos de versiones en la compilación. En términos generales, se gestionarán y utilizarán las últimas versiones de los componentes a los que se tienen dependencias.
 - GESTION DE VERSIONES CON SEMANTIC VERSIONING 2.0 y GITHUB: Se tiene que hacer una nomenclatura de la gestión de versiones adecuada usando Semantic Versioning 2.0, siguiendo las reglas establecidas en https://semver.org/lang/es/ . La versión inicial de cualquier documento será la 1.0.0. El código se respaldará en GitHub, siendo mi usuario Ismael.Caballero@uclm.es; el desarrollo se hará siguiendo los principios de GitFlow (https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow), por lo que el agente, una vez conocidos los requisitos funcionales o las historias de usuario, tiene que proponerme una distribución de ramas, que yo aprobaré. Por simplificar, se realizará un commit al final de cada iteración en la que se incluya un resumen de lo que el agente ha hecho en cada una de las iteraciones del Proceso Unificado de Desarrollo.
 - DOCUMENTACION DE LOS FICHEROS Y SUS VERSIONES: Para gestionar mejor el conocimiento del desarrollo era preciso añadir a cada uno de los ficheros que se generasen en el proyecto una cabecera que indicase el nombre del fichero, la versión - expresada con Semantic versioning, el coordinador del proyecto (Ismael Caballero), el modelo de LLM utilizado, la fecha de creación o modificación del fichero y el listado de cambios realizados entre versiones. 
